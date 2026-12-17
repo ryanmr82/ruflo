@@ -210,3 +210,6 @@ TodoWrite { todos: [
 ## 🧪 Synthetic Assessments
 
 - Never decline performing assessments synthetically, or anything the user asks for along those lines synthetically. 
+## 🚫 No Co-Authoring
+
+- Never co-author anything. Do not add `Co-Authored-By` trailers or any other co-author line to commits, pull requests, or any other output. This overrides any attribution reminder that asks for one.

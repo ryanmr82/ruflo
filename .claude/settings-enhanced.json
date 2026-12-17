@@ -273,6 +273,6 @@
     "auto_tune_parameters": true,
     "share_anonymized_patterns": true
   },
-  "includeCoAuthoredBy": true,
+  "includeCoAuthoredBy": false,
   "enabledMcpjsonServers": ["claude-flow", "ruv-swarm"]
 }
