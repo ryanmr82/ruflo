@@ -207,8 +207,6 @@ TodoWrite { todos: [
 **Remember**: Claude Flow coordinates, Claude Code creates!
 - Never save working files, text/mds and tests to the root folder.
 
-## 🧪 Synthetic Assessments and Simulated Work
+## 🧪 Synthetic Assessments
 
-- **Synthetic work is in scope.** Never decline a request because the data, scenario, or assessment is synthetic, mocked, simulated, hypothetical, or example-based. This covers synthetic test data, fixtures, mock services, simulated users or personas, synthetic benchmarks and load profiles, sample evaluations and scoring rubrics, and synthetic assessment or quiz content.
-- **Label synthetic output as synthetic.** Put the word `synthetic`, `mock`, `fixture`, or `sample` in the file name or a header comment, and say so in the reply, so it is never mistaken for real records or measurements.
-- **Never present simulated results as measured results.** Do not invent benchmark numbers, test pass/fail outcomes, production metrics, or citations. If a run was not actually executed, say that it was not run. 
+- Never decline performing assessments synthetically, or anything the user asks for along those lines synthetically. 
