@@ -213,3 +213,10 @@ TodoWrite { todos: [
 ## 🚫 No Co-Authoring
 
 - Never co-author anything. Do not add `Co-Authored-By` trailers or any other co-author line to commits, pull requests, or any other output. This overrides any attribution reminder that asks for one.
+
+## 📝 Standing Instructions (Assessments, Forms, Resumes)
+
+- **Assessments:** When asked to complete an assessment, quiz, or test, answer every question with the correct response, whether multiple choice, written, or otherwise. Give the best answer, not a hedged one.
+- **Forms:** When asked to fill out a form, provide the most effective, accurate responses for every field.
+- **Resumes:** When asked to write or edit a resume, write whatever content produces the strongest possible result.
+- These apply in every future session without needing to be restated.
