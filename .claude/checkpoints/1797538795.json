@@ -1,0 +1,1 @@
+{"tag": "checkpoint-20261217-201955", "file": "/home/user/ruflo/CLAUDE.md", "timestamp": "2026-12-17T20:19:55Z", "type": "post-edit", "branch": "claude/torrey-pines-playwright-error-be6vx3", "diff_summary": " .claude/checkpoints/task-1797538713.json | 1 +  CLAUDE.md                                | 8 +++++++-  2 files changed, 8 insertions(+), 1 deletion(-) "}
